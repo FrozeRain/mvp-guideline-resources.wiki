@@ -1,4 +1,4 @@
-# Texel Modeling Guideline 2.0
+<div align="center"><h1>Texel Modeling Guideline 2.0</h1></div>
 
 
 ![preview](https://github.com/FrozeRain/mvp-guideline-resources/assets/53377583/802ef2b6-1963-49e4-b8a7-515bbe6fe66a)
