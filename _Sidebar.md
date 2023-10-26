@@ -25,5 +25,5 @@
    - Запечка. Ambient Occlusion
    - Моделирование по чертежам. Настройка
    - [Хоткеи](6.-Полезное.-Хоткеи)
-   - [Плагины](texel-modeling-ru/plugins.md)
+   - [Плагины](6.-Полезное.-Плагины)
      - [TexTools](texel-modeling-ru/textools.md)
