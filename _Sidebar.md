@@ -1,5 +1,5 @@
 1. [Введение](1.-Введение)
-2. [Что такое Тексель?](texel-modeling-ru/what_is_texel.md)
+2. [Что такое Тексель?](2.-Что-такое-Тексель?)
 3. [Принципы моделига в текселе](texel-modeling-ru/texel_basics.md)
 4. [Видеоуроки и материалы](texel-modeling-ru/basic_tutorials.md)
 5. [Первые шаги](texel-modeling-ru/first_steps.md)
