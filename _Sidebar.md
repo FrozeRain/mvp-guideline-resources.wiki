@@ -24,6 +24,6 @@
    - Шейдинг. Шарпы
    - Запечка. Ambient Occlusion
    - Моделирование по чертежам. Настройка
-   - [Хоткеи](texel-modeling-ru/hotkeys.md)
+   - [Хоткеи](6.-Полезное.-Хоткеи)
    - [Плагины](texel-modeling-ru/plugins.md)
      - [TexTools](texel-modeling-ru/textools.md)
