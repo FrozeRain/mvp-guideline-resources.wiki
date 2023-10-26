@@ -6,3 +6,10 @@
 <div align="center">
   <a href="1.-Введение">♿ - Поехали - ♿</a>
 </div>
+
+<br>
+<div align="center">
+<a href="https://discord.gg/BCsKHdT">
+<img src="https://discordapp.com/api/guilds/262220815448276992/widget.png?style=banner2" alt="">
+</a>
+</div>
