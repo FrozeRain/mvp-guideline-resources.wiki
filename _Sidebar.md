@@ -1,4 +1,3 @@
-![Minecraft_animated_frog32](https://github.com/FrozeRain/mvp-guideline-resources/assets/53377583/de81e2a1-c769-49ea-9759-9a0f08d921a0)
 1. [Введение](1.-Введение)
 2. [Что такое Тексель?](2.-Что-такое-Тексель%3F)
 3. [Принципы моделига в текселе](3.-Принципы-моделинга-в-текселе)
@@ -28,3 +27,5 @@
    - [Хоткеи](6.-Полезное#хоткеи)
    - [Плагины](6.-Полезное#плагины)
      - [TexTools](6.-Полезное#textools)
+
+![Minecraft_animated_frog32](https://github.com/FrozeRain/mvp-guideline-resources/assets/53377583/de81e2a1-c769-49ea-9759-9a0f08d921a0)
