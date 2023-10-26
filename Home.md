@@ -5,12 +5,12 @@
 
 <p style="text-align: center;">Text_content</p>
 
-[Поехали ->](1.-Введение)
+
 
 <h3 style="text-align: center;">H3 that is center aligned</h3>
 
 <center>Centered text</center>
 
-<p align="justify">
-  Lorem ipsum
-</p>
+<div align="center">
+  <a href="1.-Введение">Поехали</a>
+</div>
