@@ -1,1 +1,1 @@
-Welcome to the mvp-guideline-resources wiki!
+# Texel Modeling Guideline 2.0
